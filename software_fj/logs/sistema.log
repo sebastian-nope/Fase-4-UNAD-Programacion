@@ -1,0 +1,262 @@
+2026-05-13 01:08:57 | INFO | software_fj | Sistema de gestión inicializado.
+2026-05-13 01:08:57 | INFO | software_fj | Cliente creado correctamente: Cliente(id=2e0fda26, nombre=Laura Gómez, documento=1020304050, correo=laura.gomez@email.com)
+2026-05-13 01:08:57 | INFO | software_fj | Cliente registrado en el sistema: Cliente(id=2e0fda26, nombre=Laura Gómez, documento=1020304050, correo=laura.gomez@email.com)
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó operación registrar_cliente.
+2026-05-13 01:08:57 | INFO | software_fj | Caso 1 ejecutado correctamente.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó la simulación del caso 1.
+2026-05-13 01:08:57 | ERROR | software_fj | Caso 2 controlado con error: El documento solo debe contener números.
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 16, in ejecutar_caso
+    resultado = funcion()
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 49, in <lambda>
+    Cliente("Carlos Ruiz", "ABC123", "carlos@email.com", "3001234567")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/cliente.py", line 26, in __init__
+    self.documento = documento
+    ^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/cliente.py", line 44, in documento
+    raise DatosInvalidosError("El documento solo debe contener números.")
+software_fj.excepciones.DatosInvalidosError: El documento solo debe contener números.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó la simulación del caso 2.
+2026-05-13 01:08:57 | ERROR | software_fj | Caso 3 controlado con error: El correo electrónico no tiene un formato válido.
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 16, in ejecutar_caso
+    resultado = funcion()
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 57, in <lambda>
+    Cliente("Marta León", "987654321", "correo-invalido", "3007654321")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/cliente.py", line 27, in __init__
+    self.correo = correo
+    ^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/cliente.py", line 61, in correo
+    raise DatosInvalidosError("El correo electrónico no tiene un formato válido.")
+software_fj.excepciones.DatosInvalidosError: El correo electrónico no tiene un formato válido.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó la simulación del caso 3.
+2026-05-13 01:08:57 | INFO | software_fj | Servicio ReservaSala creado: Reserva de sala 'Sala Ejecutiva' con capacidad 20 y recursos ['Video beam', 'Tablero']
+2026-05-13 01:08:57 | INFO | software_fj | Servicio agregado al sistema: Servicio(id=a6c0b754, nombre=Sala Ejecutiva, costo_base=45000.0, estado=disponible)
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó operación agregar_servicio.
+2026-05-13 01:08:57 | INFO | software_fj | Caso 4 ejecutado correctamente.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó la simulación del caso 4.
+2026-05-13 01:08:57 | ERROR | software_fj | Caso 5 controlado con error: El costo base debe ser mayor que cero.
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 16, in ejecutar_caso
+    resultado = funcion()
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 73, in <lambda>
+    ReservaSala("Sala con error", -10000, capacidad=10)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/servicio.py", line 113, in __init__
+    super().__init__(nombre, costo_base, disponible)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/servicio.py", line 24, in __init__
+    self.costo_base = costo_base
+    ^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/servicio.py", line 39, in costo_base
+    raise DatosInvalidosError("El costo base debe ser mayor que cero.")
+software_fj.excepciones.DatosInvalidosError: El costo base debe ser mayor que cero.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó la simulación del caso 5.
+2026-05-13 01:08:57 | INFO | software_fj | Servicio AlquilerEquipo creado: Alquiler de Portátil; disponibles: 5
+2026-05-13 01:08:57 | INFO | software_fj | Servicio agregado al sistema: Servicio(id=bdada2e3, nombre=Alquiler Portátiles, costo_base=12000.0, estado=disponible)
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó operación agregar_servicio.
+2026-05-13 01:08:57 | INFO | software_fj | Caso 6 ejecutado correctamente.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó la simulación del caso 6.
+2026-05-13 01:08:57 | INFO | software_fj | Servicio AsesoriaEspecializada creado: Asesoría virtual en Programación, especialista: Ing. Ana Torres
+2026-05-13 01:08:57 | INFO | software_fj | Servicio agregado al sistema: Servicio(id=e40a57b3, nombre=Asesoría Python POO, costo_base=80000.0, estado=disponible)
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó operación agregar_servicio.
+2026-05-13 01:08:57 | INFO | software_fj | Caso 7 ejecutado correctamente.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó la simulación del caso 7.
+2026-05-13 01:08:57 | INFO | software_fj | Reserva creada en estado pendiente: Reserva(id=5bb7844d, cliente=Laura Gómez, servicio=Sala Ejecutiva, duracion=3.0, estado=Pendiente, total=0.0)
+2026-05-13 01:08:57 | INFO | software_fj | Reserva agregada al sistema: Reserva(id=5bb7844d, cliente=Laura Gómez, servicio=Sala Ejecutiva, duracion=3.0, estado=Pendiente, total=0.0)
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó operación crear_reserva.
+2026-05-13 01:08:57 | INFO | software_fj | Reserva confirmada correctamente: 5bb7844d
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó intento de confirmación para reserva 5bb7844d
+2026-05-13 01:08:57 | INFO | software_fj | Reserva procesada correctamente: 5bb7844d | Total: 166183.50
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó intento de procesamiento para reserva 5bb7844d
+2026-05-13 01:08:57 | INFO | software_fj | Caso 8 ejecutado correctamente.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó la simulación del caso 8.
+2026-05-13 01:08:57 | ERROR | software_fj | Error al crear reserva: La cantidad de participantes supera la capacidad de la sala.
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/gestor.py", line 58, in crear_reserva
+    reserva = Reserva(cliente, servicio, duracion_horas, **parametros)
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 41, in __init__
+    self.validar()
+    ~~~~~~~~~~~~^^
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 68, in validar
+    self.servicio.validar_parametros(duracion_horas=self.duracion_horas, **self.parametros)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/servicio.py", line 138, in validar_parametros
+    raise DatosInvalidosError("La cantidad de participantes supera la capacidad de la sala.")
+software_fj.excepciones.DatosInvalidosError: La cantidad de participantes supera la capacidad de la sala.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó operación crear_reserva.
+2026-05-13 01:08:57 | ERROR | software_fj | Caso 9 controlado con error: No fue posible crear la reserva.
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/gestor.py", line 58, in crear_reserva
+    reserva = Reserva(cliente, servicio, duracion_horas, **parametros)
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 41, in __init__
+    self.validar()
+    ~~~~~~~~~~~~^^
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 68, in validar
+    self.servicio.validar_parametros(duracion_horas=self.duracion_horas, **self.parametros)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/servicio.py", line 138, in validar_parametros
+    raise DatosInvalidosError("La cantidad de participantes supera la capacidad de la sala.")
+software_fj.excepciones.DatosInvalidosError: La cantidad de participantes supera la capacidad de la sala.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 16, in ejecutar_caso
+    resultado = funcion()
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 113, in <lambda>
+    lambda: sistema.crear_reserva(
+            ~~~~~~~~~~~~~~~~~~~~~^
+        sistema.clientes[0], sistema.servicios[0], 2, participantes=200
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).resumen(),
+    ^
+  File "/mnt/data/software_fj_fase4/software_fj/gestor.py", line 61, in crear_reserva
+    raise ReservaInvalidaError("No fue posible crear la reserva.") from error
+software_fj.excepciones.ReservaInvalidaError: No fue posible crear la reserva.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó la simulación del caso 9.
+2026-05-13 01:08:57 | ERROR | software_fj | Error al crear reserva: No hay suficientes equipos disponibles.
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/gestor.py", line 58, in crear_reserva
+    reserva = Reserva(cliente, servicio, duracion_horas, **parametros)
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 41, in __init__
+    self.validar()
+    ~~~~~~~~~~~~^^
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 68, in validar
+    self.servicio.validar_parametros(duracion_horas=self.duracion_horas, **self.parametros)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/servicio.py", line 185, in validar_parametros
+    raise ServicioNoDisponibleError("No hay suficientes equipos disponibles.")
+software_fj.excepciones.ServicioNoDisponibleError: No hay suficientes equipos disponibles.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó operación crear_reserva.
+2026-05-13 01:08:57 | ERROR | software_fj | Caso 10 controlado con error: No fue posible crear la reserva.
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/gestor.py", line 58, in crear_reserva
+    reserva = Reserva(cliente, servicio, duracion_horas, **parametros)
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 41, in __init__
+    self.validar()
+    ~~~~~~~~~~~~^^
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 68, in validar
+    self.servicio.validar_parametros(duracion_horas=self.duracion_horas, **self.parametros)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/servicio.py", line 185, in validar_parametros
+    raise ServicioNoDisponibleError("No hay suficientes equipos disponibles.")
+software_fj.excepciones.ServicioNoDisponibleError: No hay suficientes equipos disponibles.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 16, in ejecutar_caso
+    resultado = funcion()
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 121, in <lambda>
+    lambda: sistema.crear_reserva(
+            ~~~~~~~~~~~~~~~~~~~~~^
+        sistema.clientes[0], sistema.servicios[1], 4, cantidad=10, seguro=True
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).resumen(),
+    ^
+  File "/mnt/data/software_fj_fase4/software_fj/gestor.py", line 61, in crear_reserva
+    raise ReservaInvalidaError("No fue posible crear la reserva.") from error
+software_fj.excepciones.ReservaInvalidaError: No fue posible crear la reserva.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó la simulación del caso 10.
+2026-05-13 01:08:57 | INFO | software_fj | Reserva creada en estado pendiente: Reserva(id=381490fd, cliente=Laura Gómez, servicio=Asesoría Python POO, duracion=2.0, estado=Pendiente, total=0.0)
+2026-05-13 01:08:57 | INFO | software_fj | Reserva agregada al sistema: Reserva(id=381490fd, cliente=Laura Gómez, servicio=Asesoría Python POO, duracion=2.0, estado=Pendiente, total=0.0)
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó operación crear_reserva.
+2026-05-13 01:08:57 | ERROR | software_fj | No se pudo procesar la reserva 381490fd: Solo se pueden procesar reservas confirmadas.
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 111, in procesar
+    raise OperacionNoPermitidaError("Solo se pueden procesar reservas confirmadas.")
+software_fj.excepciones.OperacionNoPermitidaError: Solo se pueden procesar reservas confirmadas.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó intento de procesamiento para reserva 381490fd
+2026-05-13 01:08:57 | ERROR | software_fj | Caso 11 controlado con error: No se pudo procesar la reserva por una condición inválida.
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 111, in procesar
+    raise OperacionNoPermitidaError("Solo se pueden procesar reservas confirmadas.")
+software_fj.excepciones.OperacionNoPermitidaError: Solo se pueden procesar reservas confirmadas.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 16, in ejecutar_caso
+    resultado = funcion()
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 131, in <lambda>
+    ).procesar(impuesto=0.19),
+      ~~~~~~~~^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 121, in procesar
+    raise ReservaInvalidaError("No se pudo procesar la reserva por una condición inválida.") from error
+software_fj.excepciones.ReservaInvalidaError: No se pudo procesar la reserva por una condición inválida.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó la simulación del caso 11.
+2026-05-13 01:08:57 | INFO | software_fj | Servicio AsesoriaEspecializada creado: Asesoría virtual en Arquitectura, especialista: Dr. FJ
+2026-05-13 01:08:57 | INFO | software_fj | Servicio agregado al sistema: Servicio(id=8eebe250, nombre=Asesoría No Disponible, costo_base=70000.0, estado=no disponible)
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó operación agregar_servicio.
+2026-05-13 01:08:57 | ERROR | software_fj | Error al crear reserva: El servicio 'Asesoría No Disponible' no está disponible.
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/gestor.py", line 58, in crear_reserva
+    reserva = Reserva(cliente, servicio, duracion_horas, **parametros)
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 41, in __init__
+    self.validar()
+    ~~~~~~~~~~~~^^
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 68, in validar
+    self.servicio.validar_parametros(duracion_horas=self.duracion_horas, **self.parametros)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/servicio.py", line 221, in validar_parametros
+    self.validar_disponibilidad()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/mnt/data/software_fj_fase4/software_fj/servicio.py", line 55, in validar_disponibilidad
+    raise ServicioNoDisponibleError(f"El servicio '{self.nombre}' no está disponible.")
+software_fj.excepciones.ServicioNoDisponibleError: El servicio 'Asesoría No Disponible' no está disponible.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó operación crear_reserva.
+2026-05-13 01:08:57 | ERROR | software_fj | Caso 12 controlado con error: No fue posible crear la reserva.
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/gestor.py", line 58, in crear_reserva
+    reserva = Reserva(cliente, servicio, duracion_horas, **parametros)
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 41, in __init__
+    self.validar()
+    ~~~~~~~~~~~~^^
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 68, in validar
+    self.servicio.validar_parametros(duracion_horas=self.duracion_horas, **self.parametros)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/servicio.py", line 221, in validar_parametros
+    self.validar_disponibilidad()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/mnt/data/software_fj_fase4/software_fj/servicio.py", line 55, in validar_disponibilidad
+    raise ServicioNoDisponibleError(f"El servicio '{self.nombre}' no está disponible.")
+software_fj.excepciones.ServicioNoDisponibleError: El servicio 'Asesoría No Disponible' no está disponible.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 16, in ejecutar_caso
+    resultado = funcion()
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 137, in <lambda>
+    lambda: _servicio_no_disponible(sistema),
+            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 163, in _servicio_no_disponible
+    return sistema.crear_reserva(sistema.clientes[0], servicio, 2).resumen()
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/gestor.py", line 61, in crear_reserva
+    raise ReservaInvalidaError("No fue posible crear la reserva.") from error
+software_fj.excepciones.ReservaInvalidaError: No fue posible crear la reserva.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó la simulación del caso 12.
+2026-05-13 01:08:57 | WARNING | software_fj | Cancelación inválida para reserva 5bb7844d: No se puede cancelar una reserva ya procesada.
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 91, in cancelar
+    raise OperacionNoPermitidaError("No se puede cancelar una reserva ya procesada.")
+software_fj.excepciones.OperacionNoPermitidaError: No se puede cancelar una reserva ya procesada.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó intento de cancelación para reserva 5bb7844d
+2026-05-13 01:08:57 | ERROR | software_fj | Caso 13 controlado con error: No se puede cancelar una reserva ya procesada.
+Traceback (most recent call last):
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 16, in ejecutar_caso
+    resultado = funcion()
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 143, in <lambda>
+    lambda: _cancelar_reserva_procesada(sistema),
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/simulaciones.py", line 170, in _cancelar_reserva_procesada
+    reserva_procesada.cancelar("Prueba de cancelación inválida")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/software_fj_fase4/software_fj/reserva.py", line 91, in cancelar
+    raise OperacionNoPermitidaError("No se puede cancelar una reserva ya procesada.")
+software_fj.excepciones.OperacionNoPermitidaError: No se puede cancelar una reserva ya procesada.
+2026-05-13 01:08:57 | DEBUG | software_fj | Finalizó la simulación del caso 13.
